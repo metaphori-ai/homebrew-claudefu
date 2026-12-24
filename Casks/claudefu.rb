@@ -1,6 +1,6 @@
 cask "claudefu" do
-  version "0.5.79"
-  sha256 "30e7c68832c81d817748d4a3165c4d1573e7db58dae6db9db771c9c9c1c5e574"
+  version "0.5.80"
+  sha256 "eea3eb34ca819ed692a83486c6a1c88caf27d9f72bdf74836dad736923e95e5a"
 
   url "https://github.com/metaphori-ai/claudefu/releases/download/v#{version}/ClaudeFu-v#{version}-darwin-universal.zip"
   name "ClaudeFu"
